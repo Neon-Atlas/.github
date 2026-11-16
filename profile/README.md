@@ -13,7 +13,7 @@ they are all listed.
   </tr>
   <tr>
     <td><a href="https://tracklim.it"><img src="assets/products/tracklimit.svg" width="64" height="64" alt="tracklimit"></a></td>
-    <td><strong><a href="https://tracklim.it">tracklimit</a></strong><br>An independent Formula 1 live timing and telemetry companion, built on OpenF1 data, in the browser and on Android.</td>
+    <td><strong><a href="https://tracklim.it">tracklimit</a></strong><br>An independent Formula 1 live timing and telemetry companion, built on OpenF1 data, in the browser, on iPhone and on Android.</td>
   </tr>
   <tr>
     <td><a href="https://mintelligence.app"><img src="assets/products/mintelligence.svg" width="64" height="64" alt="mintelligence"></a></td>
