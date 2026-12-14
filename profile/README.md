@@ -16,20 +16,8 @@ they are all listed.
     <td><strong><a href="https://tracklim.it">tracklimit</a></strong><br>An independent Formula 1 live timing and telemetry companion, built on OpenF1 data, in the browser, on iPhone and on Android.</td>
   </tr>
   <tr>
-    <td><a href="https://mintelligence.app"><img src="assets/products/mintelligence.svg" width="64" height="64" alt="mintelligence"></a></td>
-    <td><strong><a href="https://mintelligence.app">mintelligence</a></strong><br>A browser tool that adds up a UK online seller's Vinted, eBay, Etsy and PayPal sales for the tax year, box by box for Self Assessment.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Neon-Atlas/draw-it-out"><img src="assets/products/draw-it-out.svg" width="64" height="64" alt="draw-it-out"></a></td>
-    <td><strong><a href="https://github.com/Neon-Atlas/draw-it-out">draw-it-out</a></strong><br>A Claude Code plugin that answers questions about your own app from its code, with the file that proves it. Open source under the MIT licence.</td>
-  </tr>
-  <tr>
     <td><a href="https://playparagon.app"><img src="assets/products/paragon.svg" width="64" height="64" alt="PARAGON"></a></td>
     <td><strong><a href="https://playparagon.app">PARAGON</a></strong><br>A game in which you raise an AI in a harbour town that remembers how it was treated, alongside other players' AIs. Out now on Android, and coming to iPhone.</td>
-  </tr>
-  <tr>
-    <td><a href="https://cuppafocus.com"><img src="assets/products/cuppafocus.png" width="64" height="64" alt="Cuppafocus"></a></td>
-    <td><strong><a href="https://cuppafocus.com">Cuppafocus</a></strong><br>A warm study timer in the browser that keeps a daily streak, with no account to make.</td>
   </tr>
   <tr>
     <td><a href="https://hike.watch"><img src="assets/products/hikewatch.svg" width="64" height="64" alt="Hikewatch"></a></td>
