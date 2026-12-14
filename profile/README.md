@@ -39,6 +39,10 @@ they are all listed.
     <td><a href="https://creatorflow.media"><img src="assets/products/creatorflow.png" width="64" height="64" alt="CreatorFlow"></a></td>
     <td><strong><a href="https://creatorflow.media">CreatorFlow</a></strong><br>A marketplace for YouTube sponsor slots, priced on the viewers a creator's own analytics expect at the read, with a delivery report for both sides once the video is out.</td>
   </tr>
+  <tr>
+    <td><img src="assets/products/undeclared.png" width="64" height="64" alt="Undeclared: Smuggling Tycoon"></td>
+    <td><strong>Undeclared: Smuggling Tycoon</strong><br>A smuggling tycoon in the Age of Sail: buy cargo where it is cheap, slip it past the customs patrols and sell it where it is dear, then hire crews to work your routes while you are away. In development for iPhone and Android.</td>
+  </tr>
 </table>
 
 ## Get in touch
