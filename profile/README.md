@@ -20,10 +20,6 @@ they are all listed.
     <td><strong><a href="https://playparagon.app">PARAGON</a></strong><br>A game in which you raise an AI in a harbour town that remembers how it was treated, alongside other players' AIs. Out now on Android, and coming to iPhone.</td>
   </tr>
   <tr>
-    <td><a href="https://hike.watch"><img src="assets/products/hikewatch.svg" width="64" height="64" alt="Hikewatch"></a></td>
-    <td><strong><a href="https://hike.watch">Hikewatch</a></strong><br>When each SaaS tool a small team pays for renews, and whether its price is changing, with emails before the bill lands. Free for up to 3 tools.</td>
-  </tr>
-  <tr>
     <td><a href="https://creatorflow.media"><img src="assets/products/creatorflow.png" width="64" height="64" alt="CreatorFlow"></a></td>
     <td><strong><a href="https://creatorflow.media">CreatorFlow</a></strong><br>A marketplace for YouTube sponsor slots, priced on the viewers a creator's own analytics expect at the read, with a delivery report for both sides once the video is out.</td>
   </tr>
