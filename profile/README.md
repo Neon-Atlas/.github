@@ -25,7 +25,7 @@ they are all listed.
   </tr>
   <tr>
     <td><a href="https://undeclaredgame.com"><img src="assets/products/undeclared.png" width="64" height="64" alt="Undeclared: Smuggling Tycoon"></a></td>
-    <td><strong><a href="https://undeclaredgame.com">Undeclared: Smuggling Tycoon</a></strong><br>A smuggling tycoon in the Age of Sail: buy cargo where it is cheap, slip it past the customs patrols and sell it where it is dear, then hire crews to work your routes while you are away. In development for iPhone and Android.</td>
+    <td><strong><a href="https://undeclaredgame.com">Undeclared: Smuggling Tycoon</a></strong><br>A smuggling tycoon in the Age of Sail: buy cargo where it is cheap, slip it past the customs patrols and sell it where it is dear, across twenty ports and seven nations. Out now on the App Store for iPhone and iPad, with Android to follow.</td>
   </tr>
 </table>
 
